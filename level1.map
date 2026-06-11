@@ -1,0 +1,29 @@
+; ---- level1.map -------------------------------------------------
+; Edit this file to change the level. It is just a grid of characters.
+;
+;   #   wall        (any non-floor, non-spawn char is also a wall)
+;   .   floor       (a space ' ' is floor too)
+;
+; Spawn point + facing (place exactly one):
+;   >  spawn facing East        <  spawn facing West
+;   ^  spawn facing North       v  spawn facing South
+;   @  spawn facing East (shorthand)
+;
+; Lines beginning with ';' are comments and ignored.
+; Keep the outer edge fully walled, or rays escape into the void.
+; ------------------------------------------------------------------
+########################
+#......................#
+#..####....##....####..#
+#..#..........#.....#..#
+#..#..11111...#..#..#..#
+#.....1...1......#.....#
+#..#..1.>.1..##..#..#..#
+#..#..1...1..##..#..#..#
+#.....11.11......#.....#
+#..#..........#..#..#..#
+#..####...##.....####..#
+#......................#
+#....##....##....##....#
+#......................#
+######44####333##222####
